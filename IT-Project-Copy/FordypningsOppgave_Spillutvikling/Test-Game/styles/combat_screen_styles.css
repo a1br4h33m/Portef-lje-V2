@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    height: 100vh;
+}
+
+.header {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.spell-info{
+    color: red;
+}
+
+.health-bar {
+    width: 100px;
+    height: 20px;
+    background-color: #ddd;
+    border: 1px solid #333;
+    position: relative;
+}
+
+.player-container {
+    display: flex;
+    align-items: flex-end;
+    width: 80%;
+    justify-content: space-between;
+    margin-bottom: 10%;
+}
+
+.player {
+    width: 150px;
+}
+
+.player img {
+    max-width: 100%;
+    height: auto;
+}
+.health-bar.player {
+    background-color: #4CAF50; 
+}
+
+.health-bar.enemy {
+    background-color: #FF5733; 
+}

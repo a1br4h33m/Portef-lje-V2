@@ -1,0 +1,42 @@
+body {
+    background-image: url('Images/skateboard_background.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+  }
+  h1 {
+    color:  rgb(255, 255, 255);
+    text-align: center;
+    font-family: Apple Chancery, cursive;
+  }
+  hr {
+    border: none;
+    width: 12%;
+    height: 9px;
+    background-color: #eeeeee; 
+  }
+  div.first {
+    opacity: 0.8;
+    background-color: #272626;
+    padding: 1%;
+    width: 56%;
+    position: absolute;
+    top: 13%;
+    left: 20%;
+    text-align: center;
+  }
+  p {
+    opacity: 1;
+    color: #ffffff;
+  }
+  .center {
+    position: absolute;
+    top: 48%;
+    left: 18%;
+  }
+  .center2 {
+    position: absolute;
+    top: 48%;
+    left: 50%;
+  }
+

@@ -1,0 +1,122 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Nunito", serif;
+}
+body{
+    background-color: #0c0d14;
+} 
+.top-bar{ 
+    width: 100vw;
+    height: 4.5vh;
+    background-color: #1f2030;
+}
+.search-bar{
+    width: 17vw;
+    height: 3vh;
+    background-color: #373952;
+    border-radius: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative; 
+    top: -1.6vw; 
+}
+.search-bar:hover{
+    transition: ease-in 150ms;
+    outline: 2px solid #6842ff; 
+}
+
+.fa-bars{
+    font-size: 1.5vw;
+    color: white;
+    margin-left: 2vw;
+    margin-top: 0.4vw;
+}
+.fa-bars:hover{
+    color: rgb(194, 192, 192);
+    transition: ease-in 150ms;
+}
+.fa-magnifying-glass{
+    font-size: 0.85vw;
+    color: rgba(194, 192, 192, 0.662);
+    margin-left: 15.25vw;
+    margin-top: 0.3vw;
+}
+h1{
+    color: rgba(194, 192, 192, 0.662);
+    font-size: 14px;
+    margin-left: 0.7vw;
+    margin-top: -0.99vw;
+    position: relative;
+}
+.sidebar{
+    width: 8vw;
+    height: 95.5vh;
+    background-color: #2a2d42;
+}
+.fa-house{
+    color: white;
+    font-size: 1.1vw;
+    margin-left: 1vw;
+    margin-top: 0.75vw;
+    position: absolute;
+}
+.home-button{
+    color: #a48ee9;
+    font-size: 17px;
+    margin-left: 3.5vw;
+    margin-top: 0.9vw;
+    position: absolute;
+    transition: transform 200ms ease-in-out, color 200ms ease-in-out;
+}
+.home-button:hover{
+    transform: translateX(0.5vw); 
+    color: rgb(194, 192, 192);
+}
+.fa-clock{
+    color: white;
+    font-size: 1.1vw;
+    margin-left: 1.1vw;
+    margin-top: 2.5vw;
+    position: absolute;
+}
+.soon-button{
+    color: white;
+    font-size: 17px;
+    margin-left: 3.40vw;
+    margin-top: 2.5vw;
+    position: absolute;
+    transition: transform 200ms ease-in-out, color 200ms ease-in-out;
+}
+.soon-button:hover{
+    transform: translateX(0.5vw); 
+    color: rgb(194, 192, 192);
+}
+.button-container {
+    text-align: center;
+    margin-top: -45vw;
+    position: absolute;
+    margin-left: 15vw;
+}
+.image-button {
+    display: inline-block;
+    border: 4px solid #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+}
+.image-button img {
+    width: 350px;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease-in-out;
+}
+.image-button:hover {
+    border-color: #6842ff;
+    box-shadow: 0px 0px 15px #6842ffc0;
+}
+.image-button:hover img {
+    transform: scale(1.1);
+}
+

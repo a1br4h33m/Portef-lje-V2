@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valg 2025 | Resultat</title>
+  <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="result.css">
+  <link rel="stylesheet" href="Stem-Her.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+
+    <div class="sidebar">
+      <a href="HomePage.html"><i class="fas fa-home"></i>Home</a>
+      <a href="Stem-Her.html"><i class="fas fa-check-square"></i>Stem her</a>
+      <a href="result.html"><i class="fas fa-chart-bar"></i>Resultat</a>
+    </div>
+
+
+    <div class="main">
+      <img class="logo" src="Images/Oppdrag-4-Logo-Våpenskjold-SVG.svg" alt="Logo" />
+      
+  
+      <div class="main-content">
+        <div class="title"><span class="year">2025</span> <span class="valg">VALG</span></div>
+        <div class="sub-title">Erikstad Kommunevalg</div>
+
+        <!-- Chart container for the election results -->
+        <div class="chart-container">
+          <canvas id="voteChart"></canvas>
+        </div>
+
+        <!-- Buttons for navigating back and resetting results -->
+        <button class="back-button" onclick="goBack()">Tilbake</button>
+        <button class="reset-button" onclick="resetResults()">Tilbakestill Resultater</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="result.js"></script>
+</body>
+</html>

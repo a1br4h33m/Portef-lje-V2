@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 1000">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #000;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2 {
+        fill: url(#radial-gradient-8);
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10 {
+        isolation: isolate;
+        opacity: .75;
+      }
+
+      .cls-3 {
+        fill: url(#radial-gradient-10);
+      }
+
+      .cls-11 {
+        fill: url(#radial-gradient);
+      }
+
+      .cls-4 {
+        fill: url(#radial-gradient-9);
+      }
+
+      .cls-5 {
+        fill: url(#radial-gradient-7);
+      }
+
+      .cls-12 {
+        fill: url(#radial-gradient-2);
+      }
+
+      .cls-6 {
+        fill: url(#radial-gradient-3);
+      }
+
+      .cls-7 {
+        fill: url(#radial-gradient-6);
+      }
+
+      .cls-8 {
+        fill: url(#radial-gradient-4);
+      }
+
+      .cls-9 {
+        fill: url(#radial-gradient-11);
+      }
+
+      .cls-10 {
+        fill: url(#radial-gradient-5);
+      }
+    </style>
+    <radialGradient id="radial-gradient" cx="500.46" cy="501.73" fx="500.46" fy="501.73" r="199.5" gradientTransform="translate(-437.91 1441.01) scale(1.88 -1.87)" gradientUnits="userSpaceOnUse">
+      <stop offset=".83" stop-color="#008f8c"/>
+      <stop offset=".87" stop-color="#009490"/>
+      <stop offset=".92" stop-color="#00d7c3"/>
+      <stop offset=".93" stop-color="#00e3cc"/>
+      <stop offset=".99" stop-color="#008f8c"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-2" cx="500.46" cy="502.23" fx="500.46" fy="502.23" r="182" gradientTransform="translate(-437.91 1441.01) scale(1.88 -1.87)" gradientUnits="userSpaceOnUse">
+      <stop offset=".07" stop-color="#acaeac"/>
+      <stop offset=".75" stop-color="#a6a8a6"/>
+      <stop offset="1" stop-color="#646664" stop-opacity=".8"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-3" cx="-12250.11" cy="-132.52" fx="-12250.11" fy="-132.52" r="104" gradientTransform="translate(1845.13 613.93) scale(.09 -.09)" gradientUnits="userSpaceOnUse">
+      <stop offset=".58" stop-color="#a62424"/>
+      <stop offset=".67" stop-color="#af2d2d"/>
+      <stop offset=".81" stop-color="#c74646"/>
+      <stop offset=".99" stop-color="#f06f6f"/>
+      <stop offset="1" stop-color="#f27272"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-4" cx="-13990.78" cy="3118.82" fx="-13990.78" fy="3118.82" gradientTransform="translate(1874.55 721.41) scale(.09 -.09)" xlink:href="#radial-gradient-3"/>
+    <radialGradient id="radial-gradient-5" cx="-15058.51" cy="2508.68" fx="-15058.51" fy="2508.68" gradientTransform="translate(1826.42 748.89) scale(.09 -.09)" xlink:href="#radial-gradient-3"/>
+    <radialGradient id="radial-gradient-6" cx="-16056.91" cy="1856.95" fx="-16056.91" fy="1856.95" gradientTransform="translate(1781.42 778.27) scale(.09 -.09)" xlink:href="#radial-gradient-3"/>
+    <radialGradient id="radial-gradient-7" cx="-11399.56" cy="403.32" fx="-11399.56" fy="403.32" r="77.73" gradientTransform="translate(2041.76 552.43) scale(.11 -.13)" gradientUnits="userSpaceOnUse">
+      <stop offset=".35" stop-color="#008f8c"/>
+      <stop offset=".63" stop-color="#00bdaf"/>
+      <stop offset=".84" stop-color="#00e3cc"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-8" cx="-12181.67" cy="1497.39" fx="-12181.67" fy="1497.39" r="77.68" gradientTransform="translate(1997.4 483.06) scale(.11 -.13)" xlink:href="#radial-gradient-7"/>
+    <radialGradient id="radial-gradient-9" cx="-12771.74" cy="1692.7" fx="-12771.74" fy="1692.7" r="77.73" gradientTransform="translate(1964.27 467.42) scale(.11 -.13)" xlink:href="#radial-gradient-7"/>
+    <radialGradient id="radial-gradient-10" cx="-13737.56" cy="1165.99" fx="-13737.56" fy="1165.99" r="77.73" gradientTransform="translate(1910.51 502.42) scale(.11 -.13)" xlink:href="#radial-gradient-7"/>
+    <radialGradient id="radial-gradient-11" cx="-14572.56" cy="746.52" fx="-14572.56" fy="746.52" r="77.73" gradientTransform="translate(1863.64 529.93) scale(.11 -.13)" xlink:href="#radial-gradient-7"/>
+  </defs>
+  <!-- Generator: Adobe Illustrator 28.7.3, SVG Export Plug-In . SVG Version: 1.2.0 Build 164)  -->
+  <g>
+    <g id="Layer_1">
+      <g id="Layer_1-2" data-name="Layer_1">
+        <g>
+          <path class="cls-11" d="M500.46,874.34c-206.25,0-374.06-167.81-374.06-374.06S294.21,126.21,500.46,126.21s374.06,167.81,374.06,374.06-167.81,374.06-374.06,374.06Z"/>
+          <path d="M500.46,127.15c50.38,0,99.24,9.86,145.24,29.33,44.44,18.79,84.34,45.69,118.59,79.97,34.28,34.27,61.16,74.17,79.97,118.59,19.46,45.99,29.33,94.86,29.33,145.24s-9.86,99.24-29.33,145.24c-18.79,44.44-45.69,84.34-79.97,118.59s-74.18,61.16-118.59,79.97c-45.99,19.46-94.86,29.33-145.24,29.33s-99.24-9.86-145.24-29.33c-44.44-18.79-84.34-45.69-118.59-79.97s-61.16-74.17-79.97-118.59c-19.46-45.99-29.33-94.86-29.33-145.24s9.86-99.24,29.33-145.24c18.79-44.44,45.69-84.34,79.97-118.59,34.28-34.27,74.17-61.16,118.59-79.97,45.99-19.46,94.86-29.33,145.24-29.33M500.46,125.27c-207.11,0-375,167.89-375,375s167.89,375,375,375,375-167.89,375-375S707.58,125.27,500.46,125.27h0Z"/>
+        </g>
+        <g>
+          <path class="cls-12" d="M500.46,840.59c-188.16,0-341.25-153.08-341.25-341.25S312.31,158.09,500.46,158.09s341.25,153.09,341.25,341.25-153.08,341.25-341.25,341.25Z"/>
+          <path d="M500.46,159.02c45.94,0,90.51,9,132.47,26.74,40.52,17.14,76.91,41.68,108.17,72.94,31.26,31.26,55.8,67.65,72.94,108.17,17.74,41.96,26.74,86.51,26.74,132.47s-9,90.51-26.74,132.47c-17.14,40.52-41.68,76.91-72.94,108.17s-67.65,55.8-108.17,72.94c-41.96,17.74-86.51,26.74-132.47,26.74s-90.51-9-132.47-26.74c-40.52-17.14-76.91-41.68-108.17-72.94s-55.8-67.65-72.94-108.17c-17.74-41.96-26.74-86.51-26.74-132.47s9-90.51,26.74-132.47c17.14-40.52,41.68-76.91,72.94-108.17,31.26-31.26,67.65-55.8,108.17-72.94,41.96-17.74,86.51-26.74,132.47-26.74M500.46,157.15c-188.98,0-342.19,153.21-342.19,342.19s153.21,342.19,342.19,342.19,342.19-153.21,342.19-342.19-153.21-342.19-342.19-342.19h0Z"/>
+        </g>
+        <line class="cls-1" x1="175.15" y1="606.21" x2="225.78" y2="433.71"/>
+        <line class="cls-1" x1="298.9" y1="604.34" x2="225.78" y2="433.71"/>
+        <line class="cls-1" x1="366.4" y1="349.34" x2="298.9" y2="604.34"/>
+        <line class="cls-1" x1="433.9" y1="519.96" x2="366.4" y2="349.34"/>
+        <line class="cls-1" x1="527.65" y1="244.34" x2="433.9" y2="519.96"/>
+        <line class="cls-1" x1="580.15" y1="433.71" x2="527.65" y2="244.34"/>
+        <line class="cls-1" x1="628.9" y1="285.59" x2="580.15" y2="433.71"/>
+        <line class="cls-1" x1="628.9" y1="285.59" x2="707.65" y2="619.34"/>
+        <line class="cls-1" x1="760.15" y1="499.34" x2="707.65" y2="619.34"/>
+        <line class="cls-1" x1="810.78" y1="641.84" x2="760.15" y2="499.34"/>
+        <circle class="cls-6" cx="707.65" cy="619.34" r="9.38"/>
+        <circle class="cls-8" cx="580.15" cy="433.71" r="9.38"/>
+        <circle class="cls-10" cx="435.78" cy="516.21" r="9.38"/>
+        <circle class="cls-7" cx="300.78" cy="604.34" r="9.38"/>
+        <circle class="cls-5" cx="760.15" cy="499.34" r="9.38"/>
+        <circle class="cls-2" cx="627.96" cy="286.52" r="9.38"/>
+        <circle class="cls-4" cx="528.59" cy="245.27" r="9.38"/>
+        <circle class="cls-3" cx="366.4" cy="349.34" r="9.38"/>
+        <circle class="cls-9" cx="225.78" cy="431.84" r="9.38"/>
+      </g>
+    </g>
+  </g>
+</svg>

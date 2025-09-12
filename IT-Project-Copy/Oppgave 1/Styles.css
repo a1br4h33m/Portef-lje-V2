@@ -1,0 +1,161 @@
+*{
+    margin: 0px;
+    padding: 0px;
+} /*Removes white lines on the top and left side of the page.*/
+.top{
+    display: flex;
+    background-color: #D9D9D9;
+    width: 100vw;
+    height: 18vh;
+    border: 2px solid black;
+} /*top bar with the menu logo and logo-text*/
+.Logo-text{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+} /*Logo text "Oslo Lacrosse in the center of the top bar*/
+.Logo-panda{
+    display: block;
+} /*Panda Logo on the right side of the top bar*/
+.main-content-1{
+    margin: auto;
+    border: 2px solid rgb(0, 0, 0);
+    background-color: #94BEE6;
+    width: 61vw;
+    height: 25vh;
+} /* the box for the first paragraph of the HomePage*/
+.main-content-2{
+    margin: auto;
+    border: 2px solid rgb(0, 0, 0);
+    background-color: #94BEE6;
+    width: 61vw;
+    height: 23vh;
+} /* the 2nd box for the paragraph on the HomePage*/
+.main-text-1{
+    text-align: center;
+    font-family: "Lucida Console", "Courier New", monospace;
+} /* the text on the main-content-1 box. Centered in the box and font*/
+.main-text-2{
+    text-align: center;
+    font-family: "Lucida Console", "Courier New", monospace;
+} /* the text on the main-content-1 box. Centered in the box and font 2nd parahraph*/
+.main-text-3{
+    text-align: center;
+    font-family: "Lucida Console", "Courier New", monospace;
+} /* the text on the main-content-2 box. Centered in the box and font 3rd parahraph*/
+.main-text-4{
+    text-align: center;
+    font-family: "Lucida Console", "Courier New", monospace;
+} /* the text on the main-content-2 box. Centered in the box and font 4nd parahraph*/
+.picture{
+    text-align: center;
+} /* the picture in the middle of the first 2 text boxes.*/
+.picture > img {
+    border: 5px solid #94BEE6;
+} /* blue border around the picture in the middle of the 2 parahraphs.*/
+.footer{
+    background-color: black;
+    width: 100vw;
+    height: 25vh;
+} /* footer with contact info*/
+h1{
+    color: #000000;
+    text-align: center;
+    font-family: "Lucida Console", "Courier New", monospace;
+} /*h1 the largest out of them all color black centered and font*/
+.menu{
+    background-color: #94BEE6;
+    align-content: left;
+    width: 12vw;
+    border-right: 2px solid;
+} /* the menu in the top bar, does not do anything only changes color when hovered over*/
+h2{
+    color: #ffffff;
+    text-align: center;
+    font-family: "Lucida Console", "Courier New", monospace;
+} /* the 2nd largest out of all "h"s white and centered and font applied*/
+.menu:hover {
+    background-color: #ffffff;
+} /* code to make the menu white when hoverd over with the mice.*/
+.menu-bar-1{
+    background-color: #D9D9D9;
+    border-right: 2px solid rgb(0, 0, 0);
+    border-left: 2px solid rgb(0, 0, 0);
+    height: 12vh;
+    width: 12vw;
+    text-align: center;
+} /*the first menu bar the works "homepage" takes you to the homepage if you are on anohter page. centered, black, font, border on left and right. not all alroud because then it will be too much because borders will be clashing into eachother.*/
+.menu-bar-1:hover {
+    background-color: #ffffff;
+} /* makes the homepage button white when hovered over*/
+.menu-bar-2{
+    background-color: #D9D9D9;
+    border: 2px solid rgb(0, 0, 0);
+    height: 12vh;
+    width: 12vw;
+    text-align: center;
+} /*Bildegalleri a tag that takes you to the page otherwise same as "HomePage" font, color etc.*/
+.menu-bar-2:hover {
+    background-color: #ffffff;
+} /* makes the bildegalleri box white when hovered over.*/
+.menu-bar-3{
+    background-color: #D9D9D9;
+    border-right: 2px solid rgb(0, 0, 0);
+    border-left: 2px solid rgb(0, 0, 0);
+    height: 12vh;
+    width: 12vw;
+    text-align: center;
+} /* info box under the menu, same color and stuff like 2 other.*/
+.menu-bar-3:hover {
+    background-color: #ffffff;
+} /* makes the color white when hovered over*/
+.menu-bar-4{
+    background-color: #D9D9D9;
+    border: 2px solid rgb(0, 0, 0);
+    height: 12vh;
+    width: 12vw;
+    text-align: center;
+} /* last box under the menu.*/
+.menu-bar-4:hover {
+    background-color: #ffffff;
+} /*makes the color white when hovered over*/
+.cal{
+    background-color: #D9D9D9;
+    border: 2px solid rgb(0, 0, 0);
+    width: 17vw;
+    height: 3vh;
+    margin: auto;
+    text-align: center;
+} /* call to action a tag that takes you to the kart page. black borde , grey color, centered*/
+.cal:hover {
+    background-color: #ffffff;
+} /* makes the color white when hovered over*/
+.menu-style{
+    color: #000000;
+    font-family: "Lucida Console", "Courier New", monospace;
+} /* styles the a tag text in the menu boxes.*/
+.row1{
+    display: flex;
+    gap: 80px;
+}
+.row1 > img {
+    border: 5px solid #94BEE6;
+} /* the first row off images in bildegalleri.*/
+
+h3{
+    color: black;
+} /* h3 tag 3rd bigges of all the "h" tages. black color*/
+.align2{
+    margin-left: 8%;
+} /* aligns the paragraph and pictures in the Homepage to be in the middle and places nicely in the center. without this code. all of them will be underneath the menu bar*/
+.content{
+    display: flex;
+} /* all of the content in homepage and bildegalleri used for the layout.*/
+.pictures{
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 3vw;
+} /* all of the picture in bildegalleri centered with margin and gap in between*/

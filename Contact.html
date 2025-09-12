@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Contact</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+    body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #141414;
+  color: #eaeaea;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+    header {
+  background-color: #2b2a33;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid #444;
+}
+    nav {
+  display: flex;
+  gap: 2rem;
+  background: linear-gradient(135deg, #4e4c70, #6b5add);
+  padding: 0.5rem 2rem;
+  border-radius: 0 0 30px 30px;
+  position: relative;
+}
+    nav a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 1.2rem;
+  position: relative;
+  font-weight: 500;
+}
+    .dropdown {
+      position: relative;
+    }
+    .dropdown:hover .dropdown-content,
+    .dropdown-content:hover {
+      display: flex;
+    }
+    .dropdown-content {
+      display: none;
+      flex-direction: column;
+      position: absolute;
+      top: 2rem;
+      left: 0;
+      background-color: #3b3542;
+      padding: 0.5rem 0;
+      border-radius: 10px;
+      box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+      min-width: 180px;
+      z-index: 10;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+    .dropdown:hover .dropdown-content,
+    .dropdown-content:hover {
+      display: flex;
+      opacity: 1;
+      visibility: visible;
+    }
+    .dropdown-content a {
+      color: white;
+      padding: 0.5rem 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: background-color 0.3s ease;
+    }
+    .dropdown-content a:hover {
+      background-color: #4c4554;
+    }
+    main {
+  padding: 3rem;
+  text-align: center;
+  flex: 1;
+  background-color: #1a1a1a;
+}
+    footer {
+        margin-top: -5vw;
+  background: linear-gradient(to right, #3a3a4f, #2a2a3d);
+  padding: 2rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+    footer a {
+  font-size: 2rem;
+  color: #a59ed4;
+  transition: transform 0.3s ease, color 0.3s ease;
+  animation: pulse 2s infinite;
+}
+    footer a:hover {
+      transform: scale(1.2);
+      color: #7b73c1;
+    }
+      .intro-box {
+      max-width: 350px;
+      margin: 2rem auto;
+      background-color: #2a2733;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+      animation: fadeIn 1.5s ease-in;
+      margin-left: auto;
+    }
+
+    .intro-box p {
+      margin: 0 0 1rem 0;
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    .intro-button {
+      display: inline-block;
+      padding: 0.5rem 1.2rem;
+      background-color: #5c57a3;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background-color 0.3s;
+    }
+
+    .intro-button:hover {
+      background-color: #7872c0;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+  .intro-button {
+    display: inline-block;
+    padding: 0.5rem 1.2rem;
+    background-color: #5c57a3;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s ease;
+    animation: pulseBtn 2.5s infinite;
+  }
+
+  .intro-button:hover {
+    background-color: #7872c0;
+    transform: scale(1.05);
+  }
+  h1{
+    margin-top: -1vw;
+  }
+
+  @keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+  }
+
+  @keyframes pulseBtn {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+  }
+
+</style>
+</head>
+<body>
+  <header>
+    <img src="Images/Main-Inverted-Colored-Portfolio-logo-No-Fill-SVG.svg" alt="portfolio-logo" style="height: 90px; position: absolute; left: -1vw;" />
+    <nav>
+      <a href="Home.html">Home</a>
+      <a href="About.html">About</a>
+      <div class="dropdown">
+        <a href="#">Projects <i class="fas fa-caret-down"></i></a>
+        <div class="dropdown-content">
+          <a href="IT.html"><i class="fas fa-code"></i>IT Projects</a>
+          <a href="Media.html"><i class="fas fa-pen-nib"></i>Media Projects</a>
+        </div>
+      </div>
+      <a href="Contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+  <h1>Contact Me</h1>
+  <div class="intro-box" style="max-width: 600px;">
+    <form>
+      <label for="name">Name</label><br />
+      <input type="text" id="name" name="name" style="width: 100%; padding: 0.25rem; border-radius: 8px; border: none; margin-bottom: 1rem;" /><br />
+
+      <label for="email">Email</label><br />
+      <input type="email" id="email" name="email" style="width: 100%; padding: 0.25rem; border-radius: 8px; border: none; margin-bottom: 1rem;" /><br />
+
+      <label for="message">Message</label><br />
+      <textarea id="message" name="message" rows="5" style="width: 100%; padding: 0.25rem; border-radius: 8px; border: none; margin-bottom: 1rem;"></textarea><br />
+
+      <button type="submit" class="intro-button" style="width: 100%;">Send Message</button>
+    </form>
+  </div>
+</main>
+  <footer>
+    <a style="margin-left: -1rem;" href="https://github.com/" title="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+    <a href="https://x.com/" title="X (Twitter)" target="_blank"><i class="fab fa-x-twitter"></i></a>
+    <a href="https://www.figma.com/" title="Figma" target="_blank"><i class="fab fa-figma"></i></a>
+    <a href="https://www.adobe.com/no/creativecloud.html?gclid=EAIaIQobChMIr9C-64ucigMV42iRBR0JkCf_EAAYASAAEgI3AfD_BwE&mv=search&mv=search&mv2=paidsearch&sdid=D8F91K7Y&ef_id=EAIaIQobChMIr9C-64ucigMV42iRBR0JkCf_EAAYASAAEgI3AfD_BwE:G:s&s_kwcid=AL!3085!3!597287277752!e!!g!!adobe%20cloud!1471316635!57366258152&gad_source=1" title="Cloud" target="_blank"><i class="fas fa-cloud"></i></a>
+    <a href="https://en.wikipedia.org/wiki/HTML5" title="HTML5" target="_blank"><i class="fab fa-html5"></i></a>
+    <a href="https://en.wikipedia.org/wiki/JavaScript" title="Node.js" target="_blank"><i class="fab fa-node-js"></i></a>
+    <a href="#" title="Email"><i class="fas fa-envelope"></i></a>
+    <a href="#" title="Phone"><i class="fas fa-phone"></i></a>
+    <a href="#" title="Home"><i class="fas fa-home"></i></a>
+  </footer>
+
+</body>
+</html>

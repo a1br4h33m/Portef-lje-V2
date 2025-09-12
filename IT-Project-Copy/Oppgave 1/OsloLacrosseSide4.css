@@ -1,0 +1,158 @@
+*{
+    margin: 0px;
+    padding: 0px;
+  }
+ /*Her lager koden en top bar som skal være grå
+ .logo-text og .logo-panda er bilder på top baren*/
+  .top{
+    display: flex;
+    background-color: #D9D9D9;
+    width: 100vw;
+    height: 18vh;
+    border: 2px solid black;
+  }
+  .Logo-text{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .Logo-panda{
+    display: block;
+  }
+  .picture > img {
+    border: 5px solid #94BEE6;
+  }
+  /*Her viser koden at Footeren skal være svart og være positionert på bunnen av nettsiden, footer all text innen for footer
+  med H1 taggen skal ha hvit skriftfarge, immens nor teksten er utenfor så skal H1 tekst være svart, det er det samme med <p> tekst*/
+  .footer{
+    background-color: black;
+    width: 100vw;
+    height: 21vh;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: 10;
+  }
+  footer h1{
+    color: white;
+  }
+  h1{
+    color: black;
+    text-align: center;
+  }
+  p{
+    color: black;
+    text-align: center;
+  }
+  /*.menu skal lage en box i top venstre hjørne, fargen skal være lyseblå, teksten i menu skal være svart og i mitden av boksen*/
+  .menu{
+    background-color: #94BEE6;
+    align-content: left;
+    width: 12vw;
+    border-right: 2px solid;
+  }
+  .menu-text{
+    color: black;
+    text-align: center;
+    font-family: "Lucida Console", "Courier New", monospace;
+  }
+  /*I .main-box lages en stor boks rundt midten av skjermen der all "main content" skal være, som tekst, bilder eller generell
+  informasjon om Oslo Lacrosse*/
+  .main-box{
+    display: flex;
+    background-color: #94BEE6;
+    width: 100vw;
+    height: 60vh;
+ 
+  }
+  /*ved .left-box og .box så lages en vertical boks som skal ha 4 bokser i seg som blir definert med .box
+  innen disse boksene skal de forskjellige boksene ha lenker til de andre sidene til nettsiden, disse sidene er, homepage, bildegalleri,
+  info og Kart*/
+  .left-box{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #D9D9D9;
+    width: 12vw;
+    height: 60vh;
+    border: 2px solid black;
+    border-top: 0px solid black;
+  }
+ 
+  .box{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 30%;
+    margin: 0%;
+    height: 25vh;
+    font-family: "Lucida Console", "Courier New", monospace;
+    border: 2px solid black;
+    border-top: 0px solid black;
+    border-right: 0px solid black;
+    border-left: 0px solid black;
+  }
+  /*.tex-boxcapsule er sammlingen av .text-box1, innen .text-boxcapsule kan man lage flere tekstbokser vis man trenger og sammle de
+  innen for 1 flexbox*/
+  .text-boxcapsule{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+  }
+  .text-box1{
+    width: 25vw;
+    text-align: center;
+  }
+  /*.googlemapfrogner og .googlemaplinderud er posisjonene på 2 forskjellige "image sources" ved disse 2 div'ene så lager de
+  ett interaksjonsbar kart for de 2 lokasjonene på siden der man kan trykke på de og bli sent til google maps*/
+  .googlemapfrogner{
+    display: flex;
+    margin: 80px;
+    align-self: center;
+    border: 2px solid black;
+    align-items: center;
+    justify-content: center;
+  }
+  .googlemaplinderud{
+    display: flex;
+    margin: 80px;
+    align-self: center;
+    border: 2px solid black;
+    align-items: center;
+    justify-content: center;
+  }
+ 
+  @media only screen and (max-width: 600px) {
+ 
+    .main-box{
+        background-color: black;
+    }
+    .footer{
+        background-color: blue;
+    }
+   
+  }
+  .cal{
+    background-color: #D9D9D9;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid rgb(0, 0, 0);
+    width: 17vw;
+    height: 3vh;
+    margin: auto;
+    text-align: center;
+} /* call to action a tag that takes you to the kart page. black borde , grey color, centered*/
+.cal:hover {
+    background-color: #ffffff;
+} /* makes the color white when hovered over*/
+h3{
+    color: black;
+} /* h3 tag 3rd bigges of all the "h" tages. black color*/
+.menu:hover {
+    background-color: #ffffff;
+} /* makes the color white when hovered over*/
+.box:hover {
+    background-color: #ffffff;
+} /* makes the color white when hovered over*/
